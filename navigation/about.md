@@ -44,7 +44,6 @@ Here is what I did over my life:
 
 <comment>
 Flag Source: Wikipedia
-<comment>
 
 <script>
     // 1. Make a connection to the HTML container defined in the HTML div
