@@ -6,7 +6,6 @@ comments: true
 gallery_images:
   - Knotts1.jpg
   - Prayers1.jpg
-  - Prayers2.JPG
   - Seaworld1.jpg
   - VihaanHouse.jpg
 ---
