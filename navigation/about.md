@@ -94,9 +94,7 @@ Everything for me, as for many others, revolves around family, friends, and reli
 -  I'm Hindu, and so are a lot of my friends, so we occasionally go to festivals and hold prayers together
 - The gallery of pics has some of my family, friends, and other memorable moments.
 
-<comment>
-Gallery of Pics
-</comment>
+### Gallery of Pictures
 {% comment %}
 Assign the one-per-line front matter list for the gallery iteration.
 {% endcomment %}
