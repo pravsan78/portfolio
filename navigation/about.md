@@ -4,18 +4,11 @@ title: About
 permalink: /about/
 comments: true
 gallery_images:
-  - missionary.jpg
-  - john_tamara.jpg
-  - tamara_fam.jpg
-  - surf.jpg
-  - john_lora.jpg
-  - lora_fam.jpg
-  - lora_fam2.jpg
-  - pj_party.jpg
-  - trent_family.png
-  - claire.jpg
-  - grandkids.jpg
-  - image.jpg
+  - Knotts1.HEIC
+  - Prayers1.HEIC
+  - Prayers2.JPG
+  - Seaworld1.HEIC
+  - VihaanHouse.HEIC
 ---
 
 <!-- markdownlint-disable MD033 -->
