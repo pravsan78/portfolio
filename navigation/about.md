@@ -85,6 +85,8 @@ Here is what I did over my life:
     }
 </script>
 
+<!-- Empty Heading-->
+
 ### Culture, Family, and Fun
 
 Everything for me, as for many others, revolves around family, friends, and religion.
