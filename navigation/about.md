@@ -4,11 +4,11 @@ title: About
 permalink: /about/
 comments: true
 gallery_images:
-  - Knotts1.HEIC
-  - Prayers1.HEIC
+  - Knotts1.JPG
+  - Prayers1.JPG
   - Prayers2.JPG
-  - Seaworld1.HEIC
-  - VihaanHouse.HEIC
+  - Seaworld1.JPG
+  - VihaanHouse.JPG
 ---
 
 <!-- markdownlint-disable MD033 -->
@@ -45,6 +45,7 @@ Here is what I did over my life:
 <comment>
 Flag Source: Wikipedia
 <comment>
+
 <script>
     // 1. Make a connection to the HTML container defined in the HTML div
     var container = document.getElementById("grid_container"); // This container connects to the HTML div
