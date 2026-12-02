@@ -4,11 +4,11 @@ title: About
 permalink: /about/
 comments: true
 gallery_images:
-  - Knotts1.JPG
-  - Prayers1.JPG
-  - Prayers2.JPG
-  - Seaworld1.JPG
-  - VihaanHouse.JPG
+  - Knotts1.jpg
+  - Prayers1.jpg
+  - Prayers2.jpg
+  - Seaworld1.jpg
+  - VihaanHouse.jpg
 ---
 
 <!-- markdownlint-disable MD033 -->
