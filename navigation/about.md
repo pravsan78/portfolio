@@ -42,8 +42,7 @@ Here is what I did over my life:
     <!-- content will be added here by JavaScript -->
 </div>
 
-<comment>
-Flag Source: Wikipedia
+<!--Flag Source: Wikipedia-->
 
 <script>
     // 1. Make a connection to the HTML container defined in the HTML div
