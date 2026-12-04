@@ -52,7 +52,7 @@ Here is what I did over my life:
     var http_source = "https://upload.wikimedia.org/wikipedia/commons/";
     var living_in_the_world = [
         {"flag": "0/01/Flag_of_California.svg", "greeting": "My Home", "description": "California - 2011 - Present Day"},
-        {"flag": "0/01/Flag_of_India.svg", "greeting": "Mother tongue is Malayalam", "description": "Origin located in Kerela"},
+        {"flag": "4/40/Flag_of_India.svg", "greeting": "Mother tongue is Malayalam", "description": "Origin located in Kerela"},
     ];
     
 
