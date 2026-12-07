@@ -5,14 +5,14 @@ hide: true
 show_reading_time: false
 ---
 
-Hi! My name is [Your Full Name]
+Hi! My name is Pravan Santhosh. 
 
 ### Development Environment
 
 
 <!-- markdownlint-disable MD033 MD046 -->
 
-Hi! My name is [Your Full Name]
+Hi! My name is Pravan Santhosh.
 
 ## Learning Buttons
 
