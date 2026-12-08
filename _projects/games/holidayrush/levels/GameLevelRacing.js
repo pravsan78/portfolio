@@ -1,7 +1,6 @@
 import GameEnvBackground from '@assets/js/GameEnginev1.1/essentials/GameEnvBackground.js';
-import PlayerDriver from '@assets/js/GameEnginev1.1/essentials/PlayerDriver.js';
+import Player from '@assets/js/GameEnginev1.1/essentials/Player.js';
 import SplineBarrier from '@assets/js/GameEnginev1.1/essentials/SplineBarrier.js';
-import LapRace from '@assets/js/GameEnginev1.1/essentials/LapRace.js';
 
 class GameLevelRacing {
   static displayName = "Holiday Rush";
@@ -17,22 +16,22 @@ class GameLevelRacing {
         }
       },
       {
-        class: PlayerDriver,
+        class: Player,
         data: {
           id: "car-1",
           name: "Red Car",
           src: path + "/images/projects/racing-game/Directions_red_car.png",
           SCALE_FACTOR: 10,
-          STEP_FACTOR: 1100,
-          heading: Math.PI / 2,
-          rotateWithHeading: true,
+          STEP_FACTOR: 500,
           INIT_POSITION: { x: 0.44, y: 0.775 },
           pixels: { width: 1536, height: 1024 },
           orientation: { rows: 4, columns: 4 },
-          up: { row: 3, start: 0, columns: 1 },
+          down: { row: 0, start: 0, columns: 4 },
+          left: { row: 1, start: 0, columns: 4 },
+          right: { row: 2, start: 0, columns: 4 },
+          up: { row: 3, start: 0, columns: 4 },
           hitbox: { widthPercentage: 0.55, heightPercentage: 0.55 },
-          keypress: { up: 87, left: 65, down: 83, right: 68 },
-          driverPhysics: { maxSpeed: 6, acceleration: 0.3 }
+          keypress: { up: 87, left: 65, down: 83, right: 68 }
         }
       },
       {
@@ -128,17 +127,9 @@ class GameLevelRacing {
             { x: 0.769, y: 0.7837 }
           ]
         }
-      },
-      {
-        class: LapRace,
-        data: {
-          totalLaps: 1,
-          finishLine: { x: 0.5, top: 0.764, bottom: 0.864 },
-          checkpoint: { x: 0.5, top: 0.21, bottom: 0.28 }
-        }
       }
     ];
   }
 }
 
-export default GameLevelRacing
+export default GameLevelRacing;
