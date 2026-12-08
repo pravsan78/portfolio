@@ -8,7 +8,7 @@ class GameLevelRacing {
         class: GameEnvBackground,
         data: {
           name: "Winter Track",
-          src: path + "/_projects/games/holidayrush/images/Xmas-background.png"
+          src: path + "images/Xmas-background.png"
         }
       },
       {
