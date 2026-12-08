@@ -1,3 +1,8 @@
+import GameEnvBackground from '@assets/js/GameEnginev1.1/essentials/GameEnvBackground.js';
+import PlayerDriver from '@assets/js/GameEnginev1.1/essentials/PlayerDriver.js';
+import SplineBarrier from '@assets/js/GameEnginev1.1/essentials/SplineBarrier.js';
+import LapRace from '@assets/js/GameEnginev1.1/essentials/LapRace.js';
+
 class GameLevelRacing {
   static displayName = "Holiday Rush";
 
@@ -8,7 +13,7 @@ class GameLevelRacing {
         class: GameEnvBackground,
         data: {
           name: "Winter Track",
-          src: path + "images/Xmas-background.png"
+          src: path + "/images/Xmas-background.png"
         }
       },
       {
