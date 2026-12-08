@@ -112,3 +112,6 @@ minima:
   nav_pages:
     - navigation/projects/topics/topics.md
     - navigation/about.md
+collections:
+  projects:
+    output: true
