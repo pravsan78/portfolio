@@ -1,10 +1,10 @@
 ---
 layout: post
 title: Racing Game - Get the Fastest Lap Time
-description: Example of how to document a level while building a team gamify project
+description: Christmas-themed racing game 
 category: Gamify
 breadcrumb: true
-permalink: /gamify/gamelevelwater
+permalink: /gamify/gamelevelracing
 ---
 
 ## Why Document Your Work
