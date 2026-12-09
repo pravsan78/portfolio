@@ -1,6 +1,6 @@
 import GameEnvBackground from '@assets/js/GameEnginev1.1/essentials/GameEnvBackground.js';
-import PlayerDriver from '@assets/js/projects/holidayrush/levels/PlayerDriver.js';
-import LapRace from '@assets/js/projects/holidayrush/levels/LapRace.js';
+import PlayerDriver from '@assets/js/projects/holiday-rush/levels/PlayerDriver.js';
+import LapRace from '@assets/js/projects/holiday-rush/levels/LapRace.js';
 import SplineBarrier from '@assets/js/GameEnginev1.1/essentials/SplineBarrier.js';
 
 class GameLevelRacing {
