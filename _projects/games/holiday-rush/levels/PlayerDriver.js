@@ -56,16 +56,8 @@ export default class PlayerDriver extends Player {
     this.ctx.restore();
   }
 
-  updateDirection() {
-    this.direction = 'up';
-  }
-
-  updateVelocity() {
-    this.moved = Object.values(this.pressedKeys).some(Boolean);
-  }
-
-  getTurnRate(speed) {
-    return getDriverTurnRate(speed, this);
+updateVelocity() {
+    // Car velocity is computed from heading and speed in update()
   }
 
   update() {
@@ -74,8 +66,7 @@ export default class PlayerDriver extends Player {
       return;
     }
 
-    this.updateController();
-    const { up, down, left, right } = this.keypress;
+    const { up, down, left, right } = this.keypress || {};
 
     if (this.pressedKeys[up]) {
       this.speed = Math.min(this.speed + this.acceleration, this.maxSpeed);
