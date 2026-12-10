@@ -18,7 +18,7 @@ export default class HolidayClicker {
           targetCount: 1,
           targetSpeed: 0,
           goalScore: 100000,
-          winMessage: "You did it!",
+          winMessage: "You did it! Happy Holidays!",
           powerUps: [
             {
               name: "Elf's Helping Hand",
