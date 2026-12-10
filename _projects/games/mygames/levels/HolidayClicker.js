@@ -9,7 +9,8 @@ export default class HolidayClicker {
     this.classes = [
       {
         class: GameEnvBackground,
-        data: { name: "Background", color: "#fef3c7" }
+        data: { name: "Workshop", 
+        src: path + "/images/projects/mygames/Xmas-backgroundclicker.png" }
       },
       {
         class: ClickerGame,

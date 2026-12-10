@@ -11,7 +11,8 @@ export default class HolidayRacing {
     this.classes = [
       {
         class: GameEnvBackground,
-        data: { name: "Test", color: "#1e3a5f" }
+        data:  { name: "Winter GP", 
+          src: path + "/images/projects/mygames/Xmas-backgroundracer.png" }
       },
       {
         class: PlayerDriver,

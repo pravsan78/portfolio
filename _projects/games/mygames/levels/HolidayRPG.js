@@ -8,7 +8,8 @@ export default class HolidayRPG {
   constructor(gameEnv) {
     const path = gameEnv.path;
 
-    const backgroundData = { name: "Test", color: "#1e3a5f" };
+    const backgroundData = { name: "Igloo Village",
+src: path + "/images/projects/mygames/Xmas-backgroundRPG.png" };
 
     const playerData = {
       id: "player",
