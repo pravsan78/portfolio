@@ -13,7 +13,7 @@ export default class HolidayPlatformer {
     this.classes = [
       {
         class: GameEnvBackground,
-        data: { name: "Planet", src: path + "/images/platformer/backgrounds/planet.jpg" }
+        data: { name: "Test", color: "#1e3a5f" }
       },
       {
         class: Barrier,

@@ -11,10 +11,7 @@ export default class HolidayRacing {
     this.classes = [
       {
         class: GameEnvBackground,
-        data: {
-          name: "Winter Track",
-          src: path + "/images/projects/racing-game/Winter_Track.png"
-        }
+        data: { name: "Test", color: "#1e3a5f" }
       },
       {
         class: PlayerDriver,

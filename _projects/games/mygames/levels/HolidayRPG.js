@@ -8,10 +8,7 @@ export default class HolidayRPG {
   constructor(gameEnv) {
     const path = gameEnv.path;
 
-    const backgroundData = {
-      name: "Alien Planet",
-      src: path + "/images/projects/gamebuilder/bg/alien_planet.jpg"
-    };
+    const backgroundData = { name: "Test", color: "#1e3a5f" };
 
     const playerData = {
       id: "player",
