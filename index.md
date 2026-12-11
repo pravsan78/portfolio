@@ -99,8 +99,8 @@ Hi! My name is Pravan Santhosh.
     <a href="{{site.baseurl}}/gamify" class="ocs__btn alert-red fill">
         Gamify
     </a>
-        <a href="{{site.baseurl}}/gamify/xmasrush" class="ocs__btn alert-blue fill">
-        Holiday Rush
+        <a href="{{site.baseurl}}/mygames" class="ocs__btn alert-blue fill">
+        My Games
     </a>
 </div>
 
